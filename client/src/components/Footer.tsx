@@ -91,21 +91,28 @@ export default function Footer() {
           </div>
         </div>
         
-        <div className="border-t border-neutral-200 mt-8 pt-6 flex flex-col md:flex-row justify-between items-center">
-          <p className="text-neutral-600 text-sm">© {new Date().getFullYear()} VisualFind. All rights reserved.</p>
-          <div className="flex space-x-4 mt-4 md:mt-0">
-            <a href="#" className="text-neutral-600 hover:text-primary" aria-label="Facebook">
-              <span className="material-icons">facebook</span>
-            </a>
-            <a href="#" className="text-neutral-600 hover:text-primary" aria-label="Twitter">
-              <span className="material-icons">twitter</span>
-            </a>
-            <a href="#" className="text-neutral-600 hover:text-primary" aria-label="Instagram">
-              <span className="material-icons">instagram</span>
-            </a>
-            <a href="#" className="text-neutral-600 hover:text-primary" aria-label="Pinterest">
-              <span className="material-icons">pinterest</span>
-            </a>
+        <div className="border-t border-neutral-200 mt-8 pt-6">
+          <div className="text-neutral-600 text-sm mb-4 p-3 bg-neutral-50 rounded-md">
+            <p className="mb-1 font-medium">Amazon Affiliate Disclosure:</p>
+            <p>VisualFind is a participant in the Amazon Services LLC Associates Program, an affiliate advertising program designed to provide a means for sites to earn advertising fees by advertising and linking to Amazon.com. As an Amazon Associate, we earn from qualifying purchases.</p>
+          </div>
+          
+          <div className="flex flex-col md:flex-row justify-between items-center mt-4">
+            <p className="text-neutral-600 text-sm">© {new Date().getFullYear()} VisualFind. All rights reserved.</p>
+            <div className="flex space-x-4 mt-4 md:mt-0">
+              <a href="#" className="text-neutral-600 hover:text-primary" aria-label="Facebook">
+                <span className="material-icons">facebook</span>
+              </a>
+              <a href="#" className="text-neutral-600 hover:text-primary" aria-label="Twitter">
+                <span className="material-icons">twitter</span>
+              </a>
+              <a href="#" className="text-neutral-600 hover:text-primary" aria-label="Instagram">
+                <span className="material-icons">instagram</span>
+              </a>
+              <a href="#" className="text-neutral-600 hover:text-primary" aria-label="Pinterest">
+                <span className="material-icons">pinterest</span>
+              </a>
+            </div>
           </div>
         </div>
       </div>

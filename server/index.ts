@@ -1,6 +1,7 @@
 import express, { type Request, Response, NextFunction } from "express";
 import { registerRoutes } from "./routes";
 import { setupVite, serveStatic, log } from "./vite";
+import { loadSampleProducts } from "./sample-data";
 
 const app = express();
 app.use(express.json());
@@ -66,5 +67,12 @@ app.use((req, res, next) => {
     reusePort: true,
   }, () => {
     log(`serving on port ${port}`);
+    
+    // Load sample products for demo purposes
+    loadSampleProducts().then((count) => {
+      log(`Successfully loaded ${count} sample products`);
+    }).catch((err) => {
+      log(`Failed to load sample products: ${err.message}`);
+    });
   });
 })();
